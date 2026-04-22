@@ -11,7 +11,7 @@ body {
 }
 .login-page {
   background: white;
-  max-width: 400px;
+  max-width: 414px;
   height: 600px;
   display: flex;
   flex-direction: column;
