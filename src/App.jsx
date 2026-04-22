@@ -18,12 +18,14 @@ function App() {
     </div>
 
     <div className="form">
-
+    <div className="first-input">
     <label>Username</label><br />
     <input type="text" /><br />
-    
+</div>
+    <div className="second-input">
     <label>Password</label><br />
-    <input type="text" ref={password} onChange={(e) => setPasswords(e.target.value)}/> <br />
+    <input className="second-input" type="text" ref={password} onChange={(e) => setPasswords(e.target.value)}/> <br />
+    </div>
     <p className="indecator" ref={para}>
      {passwords.trim().length < 8 ? indecator : ''}
     </p>
